@@ -1,0 +1,39 @@
+Body { 
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+} 
+
+.Poster{
+    height: 100vh;
+    display:  flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   
+    background:  linear-gradient(to right, #91999e,#e4e69e);
+    color: rgb(22, 57, 65);
+    text-align: center;
+}
+    
+
+.title{
+      font-size: 40px;
+    font-weight: 900;
+    letter-spacing: 5px; /* spacing between letters */
+    text-transform: uppercase;
+    text-shadow: 3px 3px 10px rgba(0,0,0,0.5); /* glow effect */
+    margin-bottom: 20px;
+
+}
+
+.quote{
+     font-size: 30px; 
+    font-style: italic;
+    margin: 10px 0
+}
+
+.Author{
+  font-size: 50px;
+  font-style:oblique;
+  font-weight: bolder;
+}
